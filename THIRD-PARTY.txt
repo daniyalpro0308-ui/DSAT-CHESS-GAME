@@ -1,0 +1,4 @@
+Third-party software
+
+js/peerjs.min.js - PeerJS (https://peerjs.com), MIT License,
+Copyright (c) 2015 Michelle Bu and Eric Zhang
